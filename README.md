@@ -4,7 +4,7 @@
 
 Herramienta personal para la gestión, consulta y proyección de días y horas de vacaciones y descanso.
 
-🌐 **Sitio web:** [breaks.rk8.dev](https://breaks.rk8.dev)
+🌐 **Sitio web:** [breaks.rk8.dev](https://breaks.rk8.dev) · [rk8.dev](https://rk8.dev)
 
 ---
 
